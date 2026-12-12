@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Asen</h1>
 
 <p align="center">
-  <b>Software Developer</b> · MCA student · BCA graduate (2026) · Puducherry, India
+  <b>Software Developer</b> · Consultant at <a href="https://vegrix.in">Vegrix</a><br />
+  MCA student · BCA graduate (2026) · Puducherry, India
 </p>
 
 <p align="center">
@@ -13,7 +14,7 @@
 
 ## About me
 
-I like building things. I'm a software developer who isn't tied to one stack: give me a problem and I'll learn whatever it takes to build my way to a working answer, whether that's a mobile app, a web app, a backend or a developer tool. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
+I like building things. I'm a software developer who isn't tied to one stack: give me a problem and I'll learn whatever it takes to build my way to a working answer, whether that's a mobile app, a web app, a backend or a developer tool. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work as a consultant at [Vegrix](https://vegrix.in) and take on freelance client projects alongside my own, and I learn best by shipping things people actually use.
 
 - Cross-platform mobile apps with **Flutter** and **Firebase**
 - Web apps and backends with **React**, **Next.js**, **Node.js** and **MongoDB**
