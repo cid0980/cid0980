@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm a software developer who isn't tied to one stack. If a problem needs a new language or tool, I learn it and ship it, whether that's a mobile app, a web app, a backend or a developer tool. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
+I like building things. I'm a software developer who isn't tied to one stack: give me a problem and I'll learn whatever it takes to build my way to a working answer, whether that's a mobile app, a web app, a backend or a developer tool. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
 
 - Cross-platform mobile apps with **Flutter** and **Firebase**
 - Web apps and backends with **React**, **Next.js**, **Node.js** and **MongoDB**
