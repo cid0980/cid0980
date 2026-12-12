@@ -19,7 +19,7 @@ I'm a software developer who isn't tied to one stack. If a problem needs a new l
 - Web apps and backends with **React**, **Next.js**, **Node.js** and **MongoDB**
 - Desktop tools, automation and machine learning in **Python**
 - Agent tooling: HTTP APIs that let AI agents control a computer or phone
-- At home on **Linux**: Ubuntu is my daily driver, and I have hands-on experience with Kali Linux
+- **Linux and cybersecurity**: Ubuntu is my daily driver, and I have hands-on security experience with Kali Linux
 
 ## Tech stack
 
