@@ -1,104 +1,66 @@
-# Hi, I'm Asen 👋
-
-💻 **Software Developer** — open to every language & stack
-
-I enjoy building **mobile apps, backend systems, games, and machine learning projects** — and I'm always picking up new languages and tools. Not limited to one stack: if it solves the problem, I'll learn it and ship it.
-
-![](https://komarev.com/ghpvc/?username=cid0980&color=blue&style=flat)
-
----
-
-## 🚀 About Me
-
-* 🎓 BCA student interested in **mobile and backend development**
-* 📱 Build cross-platform apps using **Flutter**
-* ⚙️ Develop backend systems with **Node.js and Express**
-* 🤖 Exploring **machine learning with Python**
-* 🧠 Prefer learning by **building real projects**
-
----
-
-## 📊 GitHub Stats
+<h1 align="center">Hi, I'm Asen</h1>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cid0980&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=cid0980&theme=tokyonight" alt="GitHub Streak" />
+  <b>Flutter &amp; full-stack developer</b> · BCA final-year student · Puducherry, India
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cid0980&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cid0980&theme=tokyonight" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=cid0980&theme=tokyonight" alt="Productive Time" />
+  <a href="https://cid0980.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-cid0980.github.io-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:asencid07@gmail.com"><img src="https://img.shields.io/badge/Email-asencid07%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 🛠 Tech Stack
+## About me
 
-| Category      | Technologies                                    |
-| ------------- | ----------------------------------------------- |
-| **Languages** | Dart, Python, JavaScript / TypeScript           |
-| **Mobile**    | Flutter, Firebase                               |
-| **Backend**   | Node.js, Express, REST APIs, JWT Authentication |
-| **Databases** | MongoDB, MySQL, SQLite                          |
-| **Tools**     | Git, GitHub, VS Code, Linux                     |
+I build mobile apps, web apps and developer tools end to end, from the Flutter or React front end to the Node.js or Firebase backend. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
 
----
+- Cross-platform mobile apps with **Flutter** and **Firebase**
+- Full-stack web apps with **React**, **Next.js**, **Node.js** and **MongoDB**
+- Desktop tools, automation and machine learning in **Python**
+- Agent tooling: HTTP APIs that let AI agents control a computer or phone
 
-## 📦 Projects
+## Tech stack
 
-### 🔹 BlueMark – Attendance Management System
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
+</p>
 
-Role-based college attendance system.
+Also: Next.js, Express, Vite, Tailwind CSS, SvelteKit, three.js, MySQL, SQLite, Git, GitHub Actions, Linux.
 
-* Principal / HOD / Staff / Student roles
-* Unique ID login system
-* Attendance tracking and management
+## Featured projects
 
----
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [agent_bridge](https://github.com/cid0980/agent_bridge) | Gives an AI agent hands on a computer: files, shell, screen and apps through one HTTPS URL and token. | Python |
+| [Connect-win](https://github.com/cid0980/Connect-win) | Native Android bridge that lets AI agents control a phone (UI tree, gestures, screenshots, notifications) through one URL and token. | Kotlin |
+| [Laptop Check Pro](https://github.com/cid0980/Laptop-check) | One-exe Windows inspection tool for used-laptop dealers: runs hardware tests, grades condition from A+ to E and estimates resale price in ₹. | Python |
+| [Whiskerfield](https://github.com/cid0980/Whiskerfield) · [play](https://cid0980.github.io/Whiskerfield/) | Open-world cat game in the browser with an endless, seeded town. Installs as a PWA and works offline. | JavaScript, three.js |
+| [Foodverse](https://github.com/cid0980/foodverse) | Food delivery platform with customer, vendor and delivery-partner roles and JWT authentication. | Node.js, Express, MongoDB, React |
+| [BLUEMARK](https://github.com/cid0980/bluemark-attendance) | Real-time college attendance system with principal, HOD, staff and student roles. | Flutter, Firebase |
 
-### 🔹 TUNO – Real-Time Chat App
+More on my profile, including [Tandem](https://github.com/cid0980/Wallet) (shared money tracker for two partners), [Pocket Desktop](https://github.com/cid0980/Pocket-desktop) (control your PC from your phone), [KnightClub Chess](https://github.com/cid0980/Chess-knight) (live chess with friends) and [diabetes-xai](https://github.com/cid0980/diabetes-xai) (explainable ML for early diabetes prediction).
 
-Flutter messaging app with **Google authentication** and **Firebase real-time messaging**.
+## GitHub stats
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cid0980&theme=tokyonight" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cid0980&theme=tokyonight" alt="Most committed languages" height="165" />
+</p>
 
-### 🔹 ComicVerse – Anime Content App
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cid0980&theme=tokyonight" alt="GitHub streak" />
+</p>
 
-Flutter application to browse **manga, novels, and webtoons** with search and category browsing.
+## Get in touch
 
----
-
-### 🔹 Foodverse – Full-Stack Food Delivery Platform
-
-Role-based food delivery platform built with:
-
-Node.js · Express · MongoDB · React · Vite · Tailwind
-
-Features:
-
-* Customer ordering and cart system
-* Vendor restaurant and menu management
-* Delivery partner order tracking
-* JWT authentication backend
-
----
-
-### 🔹 Pixel Dodge – 2D Arcade Game
-
-A **React + TypeScript** arcade survival game where players dodge hazards, collect coins, and compete on a leaderboard.
-
----
-
-### 🔹 Crop Yield Prediction – Machine Learning Project
-
-Python-based ML model to **predict crop yield using agricultural data**.
-
----
-
-## 📫 Contact
-
-📧 **[asencid07@gmail.com](mailto:asencid07@gmail.com)**
+I'm open to freelance projects. The best way to reach me is by email at [asencid07@gmail.com](mailto:asencid07@gmail.com), and you can see more of my work on my [portfolio](https://cid0980.github.io/portfolio/).
