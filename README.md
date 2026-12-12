@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Asen</h1>
 
 <p align="center">
-  <b>Flutter &amp; full-stack developer</b> · MCA student · BCA graduate (2026) · Puducherry, India
+  <b>Software Developer</b> · MCA student · BCA graduate (2026) · Puducherry, India
 </p>
 
 <p align="center">
@@ -13,10 +13,10 @@
 
 ## About me
 
-I build mobile apps, web apps and developer tools end to end, from the Flutter or React front end to the Node.js or Firebase backend. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
+I'm a software developer who isn't tied to one stack. If a problem needs a new language or tool, I learn it and ship it, whether that's a mobile app, a web app, a backend or a developer tool. Recently I've been building tools that let AI agents operate real devices: a bridge for PCs and a native Android counterpart for phones. I work on freelance client projects alongside my own, and I learn best by shipping things people actually use.
 
 - Cross-platform mobile apps with **Flutter** and **Firebase**
-- Full-stack web apps with **React**, **Next.js**, **Node.js** and **MongoDB**
+- Web apps and backends with **React**, **Next.js**, **Node.js** and **MongoDB**
 - Desktop tools, automation and machine learning in **Python**
 - Agent tooling: HTTP APIs that let AI agents control a computer or phone
 
