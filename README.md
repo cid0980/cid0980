@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Asen</h1>
 
 <p align="center">
-  <b>Flutter &amp; full-stack developer</b> · BCA final-year student · Puducherry, India
+  <b>Flutter &amp; full-stack developer</b> · MCA student · BCA graduate (2026) · Puducherry, India
 </p>
 
 <p align="center">
-  <a href="https://cid0980.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-cid0980.github.io-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://asen-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-asen--dev.vercel.app-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:asencid07@gmail.com"><img src="https://img.shields.io/badge/Email-asencid07%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -63,4 +63,4 @@ More on my profile, including [Tandem](https://github.com/cid0980/Wallet) (share
 
 ## Get in touch
 
-I'm open to freelance projects. The best way to reach me is by email at [asencid07@gmail.com](mailto:asencid07@gmail.com), and you can see more of my work on my [portfolio](https://cid0980.github.io/portfolio/).
+I'm open to freelance projects. The best way to reach me is by email at [asencid07@gmail.com](mailto:asencid07@gmail.com), and you can see more of my work on my [portfolio](https://asen-dev.vercel.app/).
